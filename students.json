@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Rahul",
+    "email": "rahul@gmail.com",
+    "age": 20,
+    "course": "CSE",
+    "password": "rahul123"
+  },
+  {
+    "name": "Priya",
+    "email": "priya@gmail.com",
+    "age": 21,
+    "course": "IT",
+    "password": "priya123"
+  },
+  {
+    "name": "Amit",
+    "email": "amit@gmail.com",
+    "age": 20,
+    "course": "ECE",
+    "password": "amit123"
+  },
+  {
+    "name": "shekahr ",
+    "email": "shekar@gmai.com",
+    "age": "21",
+    "course": "CSE",
+    "password": "shekahr122"
+  }
+]
