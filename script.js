@@ -11,7 +11,7 @@ form.addEventListener("submit", async function(event) {
         course: document.getElementById("course").value,
         password: document.getElementById("password").value
     };
-
+     // Jenkins automatic trigger testgit
     try {
 
         const response = await fetch("http://localhost:3000/register", {
