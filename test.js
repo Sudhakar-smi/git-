@@ -105,3 +105,5 @@ if (passed) {
     console.log("TC-10 : Registration FAILED");
     process.exit(1);
 }
+
+// testing
