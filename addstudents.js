@@ -1,7 +1,8 @@
 const fs = require("fs");
 const path = require("path");
 
-const filePath = path.join(__dirname, "students.json");
+const dataDir = process.env.DATA_DIR || __dirname;
+const filePath = path.join(dataDir, "students.json");
 
 function addStudent(student) {
 
